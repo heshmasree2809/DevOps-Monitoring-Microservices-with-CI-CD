@@ -4,7 +4,7 @@ metadata:
   name: logs-service
   namespace: devops-monitoring
 spec:
-  replicas: 1
+  replicas: 1000000000000
   selector:
     matchLabels:
       app: logs-service
