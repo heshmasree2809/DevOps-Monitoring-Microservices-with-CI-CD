@@ -3,7 +3,7 @@
 # Build React frontend
 echo "Building React frontend..."
 cd ./visualization-ui/frontend || exit
-npm installlll
+npm installll
 npm run build
 
 # Copy React build files to Spring Boot backend
