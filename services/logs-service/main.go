@@ -10,7 +10,7 @@ import (
     "os"
     "time"
 
-    "github.com/gofiber/fiber/v2"dsd
+    "github.com/gofiber/fiber/v2"d
     "github.com/gofiber/fiber/v2/middleware/logger"
     "github.com/gofiber/fiber/v2/middleware/recover"
     "github.com/joho/godotenv"
