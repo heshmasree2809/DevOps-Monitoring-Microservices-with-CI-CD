@@ -7,7 +7,7 @@ require (
 	github.com/joho/godotenv v1.5.1
 	github.com/redis/go-redis/v9 v9.7.3
 	github.com/streadway/amqp v1.1.0
-	go.mongodb.org/mongo-driver v1.11.2000
+	go.mongodb.org/mongo-driver v1.11.200
 )
 
 require (
